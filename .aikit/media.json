@@ -15,10 +15,17 @@
   "assets": {
     "logo": {
       "path": "assets/logo.svg",
-      "status": "pending_review",
+      "status": "approved",
       "commit": "",
       "generated_at": "2026-11-13T23:49:16",
-      "review": null
+      "review": {
+        "status": "approved",
+        "reviewer": "agent:opencode:tinsel-alpha",
+        "method": "structural",
+        "notes": "Rendered and inspected in the 2026-12-05 visual pass: legible, no clipping/overlap, no external refs.",
+        "score": 88,
+        "reviewed_at": "2026-12-05T20:57:11"
+      }
     },
     "social_preview": {
       "path": "assets/social-preview.svg",

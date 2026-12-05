@@ -14,12 +14,10 @@
 
 </div>
 
-> [!WARNING]
-> **Archived** — READ ONLY
-> This project was retired on **2026-11-22**. The UI did not meet the owner's standards and **no further development is planned**.
-> The GitHub repository is **archived** and the code is frozen. Issues and pull requests are closed.
 
 Local-first agent workspace: multi-conversation chat, file editing, git diffs, terminal, browser preview, and plans in one fast UI for any model API.
+
+> **Archived**: Retired on 2026-11-22; the UI did not meet the owner's standards (archived 2026-11-22). This project is read-only; its GitHub repository is archived.
 
 ## ⚡ 30-Second Cold-Start Quick Reference
 
